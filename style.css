@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap');
+body {
+    font-size: 14pt;
+    font-family: "Times New Roman", Times, serif;
+    line-height: 1.5;
+    background-color: #6E4747;
+    color: #FFFFFF;
+    margin: 24px 5%;
+    text-shadow: 1px 1px 3px #000000;
+    background-image: url("images/background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.page, .block {
+    max-width: 800px;
+    margin: 12px auto;
+    box-sizing: border-box;
+}
+.block {
+    padding: 15px 20px;
+    background-color: #EFD39B;
+    color: #000000;
+    border-radius: 10px;
+    text-shadow: none;
+    margin-bottom: 12px;
+}
+h1 {
+    font-family: "Fraunces", serif;
+    text-align: center;
+    display: block;
+    margin: 0;
+    color: #000000;
+}
+h2 {
+    margin-top:0;
+    margin-bottom: 6px;
+}
+p {
+    text-indent: 36px;
+    text-align: justify;
+    margin: 0;
+}
+.menu {
+    color: #3A2B2B;
+    font-weight: bold;
+    margin-bottom: 5px;
+    text-align: center;
+}
+a {
+    color: #3A2B2B;
+    text-decoration: none;
+    font-weight: bold;
+}
+.menu a {margin: 0 20px;}
+.menu a:hover {
+    text-decoration: underline;
+}
+td {vertical-align: top;}
+.detail-name {
+    text-align: right;
+    color: #3A2B2B;
+    width: 30%;
+}
+.text-block {
+    text-align: justify;
+    margin: 12px 0;
+}
+.sub-h2 {
+    font-weight: normal; 
+    font-size: 75%; 
+    display: inline-block;
+}
+.score {
+    color: #EFBF04;
+    display: inline-block;
+    text-align: right;
+    border-radius: 999px;
+    background-color: #3A2B2B;
+    padding: 0 10px;
+}
+.review {
+    font-style: italic;
+    background-color: #ffffff;
+    border-left: 4px solid #3A2B2B;
+    padding: 10px;
+}
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 12pt;
+    border: 0;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+button {
+    width: 100%;
+    background-color: #3A2B2B;
+    color: #FFFFFF;
+    border: 0;
+    border-radius: 6px;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-family: "Times New Roman", Times, serif;
+    font-weight: bold;
+    cursor: pointer;
+}
+button:hover {
+    transition: 0.3s;
+    width: 100%;
+    background-color: #ffffff;
+    color: #3A2B2B;
+}
+textarea {
+    resize: vertical;
+    height: 100px;
+}
+fieldset {
+    border: 1px solid #3A2B2B;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+.danh-muc-sach {border-top: 2px solid #3A2B2B;}
+header {text-align: center;}
+footer {
+    text-align: center;
+    font-style: italic;
+    font-size: 80%;
+}
+.block-inline {
+    display: inline-block;
+    min-width: 240px;
+    vertical-align: top;
+}
+ul {
+    list-style-type: disc;
+    margin: 0;
+}
