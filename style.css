@@ -151,6 +151,6 @@ ul {
 }
 .author-name::before {content: " – ";}
 .book-title {
-    font-size: 100%;
+    font-size: 125%;
     font-style: italic;
 }
