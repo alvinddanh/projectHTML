@@ -54,7 +54,7 @@ a {
     font-weight: bold;
 }
 .menu a {margin: 0 20px;}
-.menu a:hover {
+a:hover {
     text-decoration: underline;
 }
 td {vertical-align: top;}
@@ -79,6 +79,9 @@ td {vertical-align: top;}
     border-radius: 999px;
     background-color: #3A2B2B;
     padding: 0 10px;
+    margin-left: 10px;
+    font-style: normal;
+    font-weight: bold;
 }
 .review {
     font-style: italic;
@@ -138,4 +141,16 @@ footer {
 ul {
     list-style-type: disc;
     margin: 0;
+}
+.DMS-image {width: 25%;}
+.author-name {
+    color: #3A2B2B; 
+    font-size: 75%; 
+    font-style: normal; 
+    display: inline-block;
+}
+.author-name::before {content: " – ";}
+.book-title {
+    font-size: 100%;
+    font-style: italic;
 }
