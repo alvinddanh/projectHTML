@@ -129,7 +129,7 @@ fieldset {
     border-radius: 8px;
     margin-bottom: 10px;
 }
-.danh-muc-sach {border-top: 2px solid #3A2B2B;}
+.danh-muc-sach {border-top: 1px solid #3A2B2B;}
 header {text-align: center;}
 footer {
     text-align: center;
@@ -145,7 +145,12 @@ ul {
     list-style-type: disc;
     margin: 0;
 }
-.DMS-image {width: 25%;}
+.DMS-image {
+    width: 25%;
+    border: 1px solid #3A2B2B;
+    padding: 6px;
+}
+.DMS-info {padding-left: 6px;}
 .author-name {
     color: #3A2B2B; 
     font-size: 75%; 
