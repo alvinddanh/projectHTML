@@ -62,6 +62,9 @@ td {vertical-align: top;}
     text-align: right;
     color: #3A2B2B;
     width: 30%;
+    font-size: 90%;
+    font-weight: bold;
+    padding-top: 2px;
 }
 .text-block {
     text-align: justify;
